@@ -1,0 +1,136 @@
+-- Generated Code Do Not Modify
+
+--@class E_JC_TOP_TO_BOTTOM_IMAGE_ANIMATION_FACTORY JcTopToBottomImageAnimationFactory class
+--@sel z_jinit___jc_top_to_bottom_image_animation_factory_3
+--@sel z_jm__get_instance_1
+class
+	E_JC_TOP_TO_BOTTOM_IMAGE_ANIMATION_FACTORY
+
+inherit
+	JCODE
+
+feature -- Java class
+
+	jdesc: JDESC
+		once
+			create Result.make ({STRING_32} "JcTopToBottomImageAnimationFactory", {STRING_32} "org.allbinary.animation.image", {STRING_32} "class", create {E_JC_TOP_TO_BOTTOM_IMAGE_ANIMATION_FACTORY})
+			Result.set_super ({E_JC_BASE_IMAGE_ANIMATION_FACTORY}.jdesc)
+			Result.link
+		ensure
+			class
+		end
+
+	jsv: SPECIAL [detachable ANY]
+		once
+			create Result.make_filled (Void, 1)
+		ensure
+			class
+		end
+
+	jss: SPECIAL [detachable ANY]
+		local
+			jv: detachable ANY
+		do
+			jv := s_jclinit_0
+			Result := jsv
+		ensure
+			class
+		end
+
+	jci: CELL [BOOLEAN]
+		once
+			create Result.put (False)
+		ensure
+			class
+		end
+
+	jhas (s: INTEGER): BOOLEAN
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_top_to_bottom_image_animation_factory_3, {JSEL}.z_jm__get_instance_1 then
+				Result := True
+			else
+			end
+		end
+
+	jdispatch (s: INTEGER; this: detachable ANY; a: SPECIAL [detachable ANY]): detachable ANY
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_top_to_bottom_image_animation_factory_3 then
+				Result := i_jinit___jc_top_to_bottom_image_animation_factory_3 (this, a [0], a [1], a [2])
+			when {JSEL}.z_jm__get_instance_1 then
+				Result := i_jm__get_instance_1 (this, a [0])
+			else
+				Result := {JR}.no_method (this, s)
+			end
+		end
+
+feature -- Java methods
+
+	s_jclinit_0: detachable ANY
+		local
+			jv: detachable ANY
+		do
+			if not jci.item then
+				jci.put (True)
+				jv := {E_JC_BASE_IMAGE_ANIMATION_FACTORY}.s_jclinit_0
+			end
+		ensure
+			class
+		end
+
+	s_jnew_3 (a1, a2, a3: detachable ANY): detachable ANY
+		local
+			v_l__image: detachable ANY
+			v_l__sequence_array: detachable ANY
+			v_l__animation_behavior_factory: detachable ANY
+			jv: detachable ANY
+			t1: detachable ANY
+			t2: detachable ANY
+			t3: detachable ANY
+			t4: detachable ANY
+		do
+			v_l__image := a1
+			v_l__sequence_array := a2
+			v_l__animation_behavior_factory := a3
+			jv := s_jclinit_0
+			t1 := v_l__image
+			t2 := v_l__sequence_array
+			t3 := v_l__animation_behavior_factory
+			jv := {E_JC_TOP_TO_BOTTOM_IMAGE_ANIMATION_FACTORY}.s_jclinit_0
+			t4 := {JR}.alloc ({E_JC_TOP_TO_BOTTOM_IMAGE_ANIMATION_FACTORY}.jdesc, False)
+			jv := {E_JC_TOP_TO_BOTTOM_IMAGE_ANIMATION_FACTORY}.i_jinit___jc_top_to_bottom_image_animation_factory_3 (t4, t1, t2, t3)
+			Result := t4
+		ensure
+			class
+		end
+
+	i_jinit___jc_top_to_bottom_image_animation_factory_3 (this, a1, a2, a3: detachable ANY): detachable ANY
+		local
+			v_l__image: detachable ANY
+			v_l__sequence_array: detachable ANY
+			v_l__animation_behavior_factory: detachable ANY
+			jv: detachable ANY
+		do
+			v_l__image := a1
+			v_l__sequence_array := a2
+			v_l__animation_behavior_factory := a3
+			jv := {E_JC_BASE_IMAGE_ANIMATION_FACTORY}.i_jinit___jc_base_image_animation_factory_7 (this, v_l__image, v_l__sequence_array, {JR}.send (v_l__image, {JSEL}.z_jm__get_width_0, {ARRAY [detachable ANY]} <<>>), {JR}.send (v_l__image, {JSEL}.z_jm__get_height_0, {ARRAY [detachable ANY]} <<>>), {INTEGER_64} 0, {INTEGER_64} 0, v_l__animation_behavior_factory)
+		ensure
+			class
+		end
+
+	i_jm__get_instance_1 (this, a1: detachable ANY): detachable ANY
+		local
+			v_l__instance_id: detachable ANY
+			v_l__scaled_image: detachable ANY
+		do
+			v_l__instance_id := a1
+			v_l__scaled_image := {JR}.send ({JR}.getf (this, {JFLD}.q_f__animation_factory_image_scale_util), {JSEL}.z_jm__create_image_5, {ARRAY [detachable ANY]} <<{JR}.send (this, {JSEL}.z_jm__get_image_0, {ARRAY [detachable ANY]} <<>>), {JR}.getf ({JR}.getf (this, {JFLD}.q_f__animation_factory_initialization_visitor), {JFLD}.q_f__width), {JR}.getf ({JR}.getf (this, {JFLD}.q_f__animation_factory_initialization_visitor), {JFLD}.q_f__height), {JR}.getf ({JR}.getf (this, {JFLD}.q_f__scale_properties), {JFLD}.q_f__scale_width), {JR}.getf ({JR}.getf (this, {JFLD}.q_f__scale_properties), {JFLD}.q_f__scale_height)>>)
+			Result := {E_JC_TOP_TO_BOTTOM_IMAGE_ANIMATION}.s_jnew_3 (v_l__scaled_image, {JR}.send (this, {JSEL}.z_jm__get_sequence_array_0, {ARRAY [detachable ANY]} <<>>), {JR}.send ({JR}.getf (this, {JFLD}.q_f__animation_behavior_factory), {JSEL}.z_jm__get_or_create_instance_0, {ARRAY [detachable ANY]} <<>>))
+		ensure
+			class
+		end
+
+end
+

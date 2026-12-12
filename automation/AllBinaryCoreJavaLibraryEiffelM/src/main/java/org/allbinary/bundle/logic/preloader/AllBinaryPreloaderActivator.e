@@ -1,0 +1,213 @@
+-- Generated Code Do Not Modify
+
+--@class E_JC_ALL_BINARY_PRELOADER_ACTIVATOR JcAllBinaryPreloaderActivator class
+--@sel z_jinit___jc_all_binary_preloader_activator_0
+--@sel z_jm__start_1
+--@sel z_jm__register_as_service_0
+--@sel z_jm__stop_1
+--@fld q_f__log_util
+--@fld q_f__common_strings
+class
+	E_JC_ALL_BINARY_PRELOADER_ACTIVATOR
+
+inherit
+	JCODE
+		redefine
+			jnew_instance
+		end
+
+feature -- Java class
+
+	jnew_instance: detachable ANY
+		do
+			Result := s_jnew_0
+		end
+
+	jdesc: JDESC
+		once
+			create Result.make ({STRING_32} "JcAllBinaryPreloaderActivator", {STRING_32} "org.allbinary.bundle.logic.preloader", {STRING_32} "class", create {E_JC_ALL_BINARY_PRELOADER_ACTIVATOR})
+			Result.set_super ({E_J_OBJECT}.jdesc)
+			Result.add_interface_name ({STRING_32} "JcBundleActivator")
+			Result.add_slot ({JFLD}.q_f__log_util, Void)
+			Result.add_slot ({JFLD}.q_f__common_strings, Void)
+			Result.link
+		ensure
+			class
+		end
+
+	jsv: SPECIAL [detachable ANY]
+		once
+			create Result.make_filled (Void, 2)
+		ensure
+			class
+		end
+
+	jss: SPECIAL [detachable ANY]
+		local
+			jv: detachable ANY
+		do
+			jv := s_jclinit_0
+			Result := jsv
+		ensure
+			class
+		end
+
+	jci: CELL [BOOLEAN]
+		once
+			create Result.put (False)
+		ensure
+			class
+		end
+
+	x_context: INTEGER = 0
+
+	x__c_r_y_p_t___r_e_g_i_s_t_r_y___n_a_m_e: INTEGER = 1
+
+	jhas (s: INTEGER): BOOLEAN
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_all_binary_preloader_activator_0, {JSEL}.z_jm__start_1, {JSEL}.z_jm__register_as_service_0, {JSEL}.z_jm__stop_1 then
+				Result := True
+			else
+			end
+		end
+
+	jdispatch (s: INTEGER; this: detachable ANY; a: SPECIAL [detachable ANY]): detachable ANY
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_all_binary_preloader_activator_0 then
+				Result := i_jinit___jc_all_binary_preloader_activator_0 (this)
+			when {JSEL}.z_jm__start_1 then
+				Result := i_jm__start_1 (this, a [0])
+			when {JSEL}.z_jm__register_as_service_0 then
+				Result := i_jm__register_as_service_0 (this)
+			when {JSEL}.z_jm__stop_1 then
+				Result := i_jm__stop_1 (this, a [0])
+			else
+				Result := {JR}.no_method (this, s)
+			end
+		end
+
+feature -- Java methods
+
+	s_jclinit_0: detachable ANY
+		local
+			jv: detachable ANY
+		do
+			if not jci.item then
+				jci.put (True)
+				jv := {JR}.sput (jsv, x__c_r_y_p_t___r_e_g_i_s_t_r_y___n_a_m_e, {STRING_32} "bundle.abcs.logic.system.loader.CryptService")
+			end
+		ensure
+			class
+		end
+
+	s_jnew_0: detachable ANY
+		local
+			jv: detachable ANY
+			t1: detachable ANY
+		do
+			jv := s_jclinit_0
+			jv := {E_JC_ALL_BINARY_PRELOADER_ACTIVATOR}.s_jclinit_0
+			t1 := {JR}.alloc ({E_JC_ALL_BINARY_PRELOADER_ACTIVATOR}.jdesc, False)
+			jv := {E_JC_ALL_BINARY_PRELOADER_ACTIVATOR}.i_jinit___jc_all_binary_preloader_activator_0 (t1)
+			Result := t1
+		ensure
+			class
+		end
+
+	i_jinit___jc_all_binary_preloader_activator_0 (this: detachable ANY): detachable ANY
+		local
+			jv: detachable ANY
+		do
+			jv := {E_J_OBJECT}.i_jinit___j_object_0 (this)
+			jv := {JR}.setf (this, {JFLD}.q_f__log_util, {E_JC_LOG_UTIL}.s_jm__get_instance_0)
+			jv := {JR}.setf (this, {JFLD}.q_f__common_strings, {E_JC_COMMON_STRINGS}.s_jm__get_instance_0)
+		ensure
+			class
+		end
+
+	s_jm__get_bundle_context_0: detachable ANY
+		local
+			jv: detachable ANY
+		do
+			jv := s_jclinit_0
+			Result := jsv.item (x_context)
+		ensure
+			class
+		end
+
+	i_jm__start_1_t1 (jf: JFRAME)
+		local
+			jtried: BOOLEAN
+			jex: detachable ANY
+			jv: detachable ANY
+		do
+			if not jtried then
+				jv := {JR}.send ({JR}.getf (jf.l.item (0), {JFLD}.q_f__log_util), {JSEL}.z_jm__put_f_3, {ARRAY [detachable ANY]} <<{JR}.getf ({JR}.getf (jf.l.item (0), {JFLD}.q_f__common_strings), {JFLD}.q_f___s_t_a_r_t), jf.l.item (0), {STRING_32} "start">>)
+				jv := {JR}.sput (jsv, x_context, jf.l.item (1))
+				jv := {JR}.send (jf.l.item (0), {JSEL}.z_jm__register_as_service_0, {ARRAY [detachable ANY]} <<>>)
+			else
+				if {JR}.catch_match (jex, {ARRAY [STRING_32]} <<{STRING_32} "JcException">>) then
+					jf.l.put (jex, 2)
+					jv := {JR}.send ({JR}.getf (jf.l.item (0), {JFLD}.q_f__log_util), {JSEL}.z_jm__put_4, {ARRAY [detachable ANY]} <<{JR}.getf ({JR}.getf (jf.l.item (0), {JFLD}.q_f__common_strings), {JFLD}.q_f___e_x_c_e_p_t_i_o_n), jf.l.item (0), {STRING_32} "start", jf.l.item (2)>>)
+					{JR}.throw (jf.l.item (2))
+				else
+					{JR}.throw (jex)
+				end
+			end
+		ensure
+			class
+		rescue
+			if not jtried then
+				jex := {JR}.caught
+				if jex /= Void then
+					jtried := True
+					retry
+				end
+			end
+		end
+
+	i_jm__start_1 (this, a1: detachable ANY): detachable ANY
+		local
+			jf: JFRAME
+		do
+			create jf.make (3)
+			jf.l.put (this, 0)
+			jf.l.put (a1, 1)
+			i_jm__start_1_t1 (jf)
+			Result := jf.res
+		ensure
+			class
+		end
+
+	i_jm__register_as_service_0 (this: detachable ANY): detachable ANY
+		local
+			v_l__properties: detachable ANY
+			v_l__service_registration: detachable ANY
+			v_l__service_reference: detachable ANY
+		do
+			v_l__properties := {JR}.send ({E_JC_STD_UTIL}.s_jm__get_instance_0, {JSEL}.z_jm__create_hashtable_0, {ARRAY [detachable ANY]} <<>>)
+			v_l__service_registration := {JR}.send (jsv.item (x_context), {JSEL}.z_jm__register_service_3, {ARRAY [detachable ANY]} <<jsv.item (x__c_r_y_p_t___r_e_g_i_s_t_r_y___n_a_m_e), {E_JC_CRYPT_SERVICE_FACTORY}.s_jnew_0, v_l__properties>>)
+			v_l__service_reference := {JR}.send (v_l__service_registration, {JSEL}.z_jm__get_reference_0, {ARRAY [detachable ANY]} <<>>)
+			v_l__service_reference := {JR}.send (jsv.item (x_context), {JSEL}.z_jm__get_service_reference_1, {ARRAY [detachable ANY]} <<jsv.item (x__c_r_y_p_t___r_e_g_i_s_t_r_y___n_a_m_e)>>)
+			if {JR}.jeq (v_l__service_reference, Void) then
+				{JR}.throw ({E_JC_EXCEPTION}.s_jnew_1 ({STRING_32} "No Such Service Reference"))
+			end
+		ensure
+			class
+		end
+
+	i_jm__stop_1 (this, a1: detachable ANY): detachable ANY
+		local
+			v_l__context: detachable ANY
+			jv: detachable ANY
+		do
+			v_l__context := a1
+			jv := {JR}.send ({JR}.getf (this, {JFLD}.q_f__log_util), {JSEL}.z_jm__put_f_3, {ARRAY [detachable ANY]} <<{JR}.getf ({JR}.getf (this, {JFLD}.q_f__common_strings), {JFLD}.q_f___s_t_a_r_t), this, {STRING_32} "stop">>)
+		ensure
+			class
+		end
+
+end
+

@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMEiffel</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMEiffel</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryEiffelM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryEiffelM</module>
+        <!--
+        <module>../../../../working_thirdpartyeiffel/security/BouncyCastleDESJavaLibraryEiffelM</module>
+        <module>../../../../working_thirdpartyeiffel/communication/XmlRpc/XmlRpcJavaLibraryEiffelM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryEiffelM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryEiffelM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryEiffelM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryEiffelM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryEiffelM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryEiffelM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryEiffelM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryEiffelM</module>
+
+        <module>../../DebugJavaLibraryEiffelM</module>             
+        <module>../../ResourceLibraryEiffelM</module>
+        <module>../../ResourceJ2MEJavaLibraryEiffelM</module>
+        <!--<module>../../AndroidResourceLibraryEiffelM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryEiffelM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryEiffelM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryEiffelM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryEiffelM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryEiffelM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryEiffelM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryEiffelM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryEiffelM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryEiffelM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryEiffelM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryEiffelM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryEiffelM</module>
+
+        <module>../../games/GameInputLibraryEiffelM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryEiffelM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryEiffelM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryEiffelM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryEiffelM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryEiffelM</module>   
+        <module>../../games/GameConfigurationJavaLibraryEiffelM</module>
+
+        <module>../../games/GameIntermissionLibraryEiffelM</module>
+
+        <module>../../GroupLibraryEiffelM</module>
+
+        <module>../../input/NoSensorJavaLibraryEiffelM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryEiffelM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryEiffelM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryEiffelM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryEiffelM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryEiffelM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryEiffelM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryEiffelM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryEiffelM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryEiffelM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryEiffelM</module>
+        <module>../../input/MotionGestureJavaLibraryEiffelM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryEiffelM</module>
+
+        <module>../../games/GameInputPersistanceLibraryEiffelM</module>
+        <module>../../games/GameInputNoPersistanceLibraryEiffelM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryEiffelM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryEiffelM</module>
+        <module>../../input/NoGyroSensorJavaLibraryEiffelM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryEiffelM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryEiffelM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryEiffelM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryEiffelM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryEiffelM</module>
+        <module>../../media/sound/SoundJ2MELibraryEiffelM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryEiffelM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryEiffelM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryEiffelM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryEiffelM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryEiffelM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryEiffelM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryEiffelM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryEiffelM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryEiffelM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryEiffelM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryEiffelM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryEiffelM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryEiffelM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryEiffelM</module>
+        <module>../../games/GameResourceJavaLibraryEiffelM</module>
+        <module>../../games/GameSoundsJavaLibraryEiffelM</module>
+
+        <module>../../input/TouchInputLibraryEiffelP</module>
+
+        <module>../../media/MediaDataEiffelM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryEiffelM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryEiffelM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryEiffelM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryEiffelM</module>
+
+        <module>../../FullScreenNoneJavaLibraryEiffelM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryEiffelM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryEiffelM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryEiffelM</module>
+
+        <module>../../lib/TrigJ2MELibraryEiffelM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryEiffelM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryEiffelM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryEiffelM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryEiffelM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryEiffelM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryEiffelM</module>
+
+        <module>../GameNotificationJavaLibraryEiffelM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryEiffelM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryEiffelM</module>
+        <module>../SWTJavaLibraryEiffelM</module>
+        <module>../GameJ2MELibraryEiffelM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOEiffelM</module>
+        -->
+    
+    </modules>
+
+</project>
+

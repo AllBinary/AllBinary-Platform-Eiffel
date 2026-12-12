@@ -1,0 +1,152 @@
+-- Generated Code Do Not Modify
+
+--@class E_JC_GEOGRAPHIC_PATH_FINDER_BASE JcGeographicPathFinderBase class
+--@sel z_jinit___jc_geographic_path_finder_base_0
+--@sel z_jm__search_total_path_3
+--@sel z_jm__search_total_path_n_4
+--@fld q_f__common_strings
+class
+	E_JC_GEOGRAPHIC_PATH_FINDER_BASE
+
+inherit
+	JCODE
+		redefine
+			jnew_instance
+		end
+
+feature -- Java class
+
+	jnew_instance: detachable ANY
+		do
+			Result := s_jnew_0
+		end
+
+	jdesc: JDESC
+		once
+			create Result.make ({STRING_32} "JcGeographicPathFinderBase", {STRING_32} "org.allbinary.media.graphics.geography.pathfinding", {STRING_32} "class", create {E_JC_GEOGRAPHIC_PATH_FINDER_BASE})
+			Result.set_super ({E_J_OBJECT}.jdesc)
+			Result.add_slot ({JFLD}.q_f__common_strings, Void)
+			Result.link
+		ensure
+			class
+		end
+
+	jsv: SPECIAL [detachable ANY]
+		once
+			create Result.make_filled (Void, 1)
+		ensure
+			class
+		end
+
+	jss: SPECIAL [detachable ANY]
+		local
+			jv: detachable ANY
+		do
+			jv := s_jclinit_0
+			Result := jsv
+		ensure
+			class
+		end
+
+	jci: CELL [BOOLEAN]
+		once
+			create Result.put (False)
+		ensure
+			class
+		end
+
+	x__n_u_l_l___g_e_o_g_r_a_p_h_i_c___p_a_t_h___f_i_n_d_e_r___b_a_s_e: INTEGER = 0
+
+	jhas (s: INTEGER): BOOLEAN
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_geographic_path_finder_base_0, {JSEL}.z_jm__search_total_path_3, {JSEL}.z_jm__search_total_path_n_4 then
+				Result := True
+			else
+			end
+		end
+
+	jdispatch (s: INTEGER; this: detachable ANY; a: SPECIAL [detachable ANY]): detachable ANY
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_geographic_path_finder_base_0 then
+				Result := i_jinit___jc_geographic_path_finder_base_0 (this)
+			when {JSEL}.z_jm__search_total_path_3 then
+				Result := i_jm__search_total_path_3 (this, a [0], a [1], a [2])
+			when {JSEL}.z_jm__search_total_path_n_4 then
+				Result := i_jm__search_total_path_n_4 (this, a [0], a [1], a [2], a [3])
+			else
+				Result := {JR}.no_method (this, s)
+			end
+		end
+
+feature -- Java methods
+
+	s_jclinit_0: detachable ANY
+		local
+			jv: detachable ANY
+		do
+			if not jci.item then
+				jci.put (True)
+				jv := {JR}.sput (jsv, x__n_u_l_l___g_e_o_g_r_a_p_h_i_c___p_a_t_h___f_i_n_d_e_r___b_a_s_e, {E_JC_GEOGRAPHIC_PATH_FINDER_BASE}.s_jnew_0)
+			end
+		ensure
+			class
+		end
+
+	s_jnew_0: detachable ANY
+		local
+			jv: detachable ANY
+			t1: detachable ANY
+		do
+			jv := s_jclinit_0
+			jv := {E_JC_GEOGRAPHIC_PATH_FINDER_BASE}.s_jclinit_0
+			t1 := {JR}.alloc ({E_JC_GEOGRAPHIC_PATH_FINDER_BASE}.jdesc, False)
+			jv := {E_JC_GEOGRAPHIC_PATH_FINDER_BASE}.i_jinit___jc_geographic_path_finder_base_0 (t1)
+			Result := t1
+		ensure
+			class
+		end
+
+	i_jinit___jc_geographic_path_finder_base_0 (this: detachable ANY): detachable ANY
+		local
+			jv: detachable ANY
+		do
+			jv := {E_J_OBJECT}.i_jinit___j_object_0 (this)
+			jv := {JR}.setf (this, {JFLD}.q_f__common_strings, {E_JC_COMMON_STRINGS}.s_jm__get_instance_0)
+		ensure
+			class
+		end
+
+	i_jm__search_total_path_3 (this, a1, a2, a3: detachable ANY): detachable ANY
+		local
+			v_l__start_path_finding_node_list: detachable ANY
+			v_l__end_path_finding_node_list: detachable ANY
+			v_l__total_paths: detachable ANY
+		do
+			v_l__start_path_finding_node_list := a1
+			v_l__end_path_finding_node_list := a2
+			v_l__total_paths := a3
+			{JR}.throw ({E_JC_RUNTIME_EXCEPTION}.s_jnew_0)
+		ensure
+			class
+		end
+
+	i_jm__search_total_path_n_4 (this, a1, a2, a3, a4: detachable ANY): detachable ANY
+		local
+			v_l__start_path_finding_node_list: detachable ANY
+			v_l__end_path_finding_node_list: detachable ANY
+			v_l__total_paths: detachable ANY
+			v_l__multipass_state: detachable ANY
+		do
+			v_l__start_path_finding_node_list := a1
+			v_l__end_path_finding_node_list := a2
+			v_l__total_paths := a3
+			v_l__multipass_state := a4
+			{JR}.throw ({E_JC_RUNTIME_EXCEPTION}.s_jnew_0)
+		ensure
+			class
+		end
+
+end
+

@@ -1,0 +1,169 @@
+-- Generated Code Do Not Modify
+
+--@class E_JC_TERRAIN_EVENT JcTerrainEvent class
+--@sel z_jinit___jc_terrain_event_1
+--@sel z_jm__to_string_0
+--@sel z_jm__get_basic_terrain_info_0
+--@sel z_jm__set_basic_terrain_info_1
+--@sel z_jm__set_basic_terrain_info_for_circular_static_pool_1
+--@fld q_f__basic_terrain_info
+class
+	E_JC_TERRAIN_EVENT
+
+inherit
+	JCODE
+
+feature -- Java class
+
+	jdesc: JDESC
+		once
+			create Result.make ({STRING_32} "JcTerrainEvent", {STRING_32} "org.allbinary.game.terrain", {STRING_32} "class", create {E_JC_TERRAIN_EVENT})
+			Result.set_super ({E_JC_ALL_BINARY_EVENT_OBJECT}.jdesc)
+			Result.add_slot ({JFLD}.q_f__basic_terrain_info, Void)
+			Result.link
+		ensure
+			class
+		end
+
+	jsv: SPECIAL [detachable ANY]
+		once
+			create Result.make_filled (Void, 1)
+		ensure
+			class
+		end
+
+	jss: SPECIAL [detachable ANY]
+		local
+			jv: detachable ANY
+		do
+			jv := s_jclinit_0
+			Result := jsv
+		ensure
+			class
+		end
+
+	jci: CELL [BOOLEAN]
+		once
+			create Result.put (False)
+		ensure
+			class
+		end
+
+	jhas (s: INTEGER): BOOLEAN
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_terrain_event_1, {JSEL}.z_jm__to_string_0, {JSEL}.z_jm__get_basic_terrain_info_0, {JSEL}.z_jm__set_basic_terrain_info_1, 
+				{JSEL}.z_jm__set_basic_terrain_info_for_circular_static_pool_1 then
+				Result := True
+			else
+			end
+		end
+
+	jdispatch (s: INTEGER; this: detachable ANY; a: SPECIAL [detachable ANY]): detachable ANY
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_terrain_event_1 then
+				Result := i_jinit___jc_terrain_event_1 (this, a [0])
+			when {JSEL}.z_jm__to_string_0 then
+				Result := i_jm__to_string_0 (this)
+			when {JSEL}.z_jm__get_basic_terrain_info_0 then
+				Result := i_jm__get_basic_terrain_info_0 (this)
+			when {JSEL}.z_jm__set_basic_terrain_info_1 then
+				Result := i_jm__set_basic_terrain_info_1 (this, a [0])
+			when {JSEL}.z_jm__set_basic_terrain_info_for_circular_static_pool_1 then
+				Result := i_jm__set_basic_terrain_info_for_circular_static_pool_1 (this, a [0])
+			else
+				Result := {JR}.no_method (this, s)
+			end
+		end
+
+feature -- Java methods
+
+	s_jclinit_0: detachable ANY
+		local
+			jv: detachable ANY
+		do
+			if not jci.item then
+				jci.put (True)
+				jv := {E_JC_ALL_BINARY_EVENT_OBJECT}.s_jclinit_0
+			end
+		ensure
+			class
+		end
+
+	s_jnew_1 (a1: detachable ANY): detachable ANY
+		local
+			v_l__basic_terrain_info: detachable ANY
+			jv: detachable ANY
+			t1: detachable ANY
+			t2: detachable ANY
+		do
+			v_l__basic_terrain_info := a1
+			jv := s_jclinit_0
+			t1 := v_l__basic_terrain_info
+			jv := {E_JC_TERRAIN_EVENT}.s_jclinit_0
+			t2 := {JR}.alloc ({E_JC_TERRAIN_EVENT}.jdesc, False)
+			jv := {E_JC_TERRAIN_EVENT}.i_jinit___jc_terrain_event_1 (t2, t1)
+			Result := t2
+		ensure
+			class
+		end
+
+	i_jinit___jc_terrain_event_1 (this, a1: detachable ANY): detachable ANY
+		local
+			v_l__basic_terrain_info: detachable ANY
+			jv: detachable ANY
+		do
+			v_l__basic_terrain_info := a1
+			jv := {E_JC_ALL_BINARY_EVENT_OBJECT}.i_jinit___jc_all_binary_event_object_1 (this, v_l__basic_terrain_info)
+			jv := {JR}.setf (this, {JFLD}.q_f__basic_terrain_info, {E_JC_BASIC_TERRAIN_INFO}.jss.item ({E_JC_BASIC_TERRAIN_INFO}.x__n_u_l_l___b_a_s_i_c___t_e_r_r_a_i_n___i_n_f_o))
+			jv := {JR}.send (this, {JSEL}.z_jm__set_basic_terrain_info_1, {ARRAY [detachable ANY]} <<{JR}.getf (this, {JFLD}.q_f__basic_terrain_info)>>)
+		ensure
+			class
+		end
+
+	i_jm__to_string_0 (this: detachable ANY): detachable ANY
+		local
+			v_l__string_buffer: detachable ANY
+			jv: detachable ANY
+		do
+			v_l__string_buffer := {E_JC_STRING_MAKER}.s_jnew_0
+			jv := {JR}.send (v_l__string_buffer, {JSEL}.z_jm__append_1, {ARRAY [detachable ANY]} <<{STRING_32} "TerrainEvent: %/10/">>)
+			jv := {JR}.send (v_l__string_buffer, {JSEL}.z_jm__append_1, {ARRAY [detachable ANY]} <<{STRING_32} "LayerInterface: ">>)
+			jv := {JR}.send (v_l__string_buffer, {JSEL}.z_jm__append_1, {ARRAY [detachable ANY]} <<{JR}.send ({JR}.getf (this, {JFLD}.q_f__basic_terrain_info), {JSEL}.z_jm__to_string_0, {ARRAY [detachable ANY]} <<>>)>>)
+			Result := {JR}.send (v_l__string_buffer, {JSEL}.z_jm__to_string_0, {ARRAY [detachable ANY]} <<>>)
+		ensure
+			class
+		end
+
+	i_jm__get_basic_terrain_info_0 (this: detachable ANY): detachable ANY
+		do
+			Result := {JR}.getf (this, {JFLD}.q_f__basic_terrain_info)
+		ensure
+			class
+		end
+
+	i_jm__set_basic_terrain_info_1 (this, a1: detachable ANY): detachable ANY
+		local
+			v_l__basic_terrain_info: detachable ANY
+			jv: detachable ANY
+		do
+			v_l__basic_terrain_info := a1
+			jv := {JR}.setf (this, {JFLD}.q_f__basic_terrain_info, v_l__basic_terrain_info)
+		ensure
+			class
+		end
+
+	i_jm__set_basic_terrain_info_for_circular_static_pool_1 (this, a1: detachable ANY): detachable ANY
+		local
+			v_l__basic_terrain_info: detachable ANY
+			jv: detachable ANY
+		do
+			v_l__basic_terrain_info := a1
+			jv := {JR}.setf (this, {JFLD}.q_f__basic_terrain_info, v_l__basic_terrain_info)
+		ensure
+			class
+		end
+
+end
+

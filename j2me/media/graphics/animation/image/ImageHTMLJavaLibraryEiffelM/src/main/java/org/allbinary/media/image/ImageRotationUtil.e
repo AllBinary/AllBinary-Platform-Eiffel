@@ -1,0 +1,164 @@
+-- Generated Code Do Not Modify
+
+--@class E_JC_IMAGE_ROTATION_UTIL JcImageRotationUtil class
+--@sel z_jinit___jc_image_rotation_util_0
+--@sel z_jm__create_rotated_image_2
+class
+	E_JC_IMAGE_ROTATION_UTIL
+
+inherit
+	JCODE
+		redefine
+			jnew_instance
+		end
+
+feature -- Java class
+
+	jnew_instance: detachable ANY
+		do
+			Result := s_jnew_0
+		end
+
+	jdesc: JDESC
+		once
+			create Result.make ({STRING_32} "JcImageRotationUtil", {STRING_32} "org.allbinary.media.image", {STRING_32} "class", create {E_JC_IMAGE_ROTATION_UTIL})
+			Result.set_super ({E_J_OBJECT}.jdesc)
+			Result.link
+		ensure
+			class
+		end
+
+	jsv: SPECIAL [detachable ANY]
+		once
+			create Result.make_filled (Void, 1)
+		ensure
+			class
+		end
+
+	jss: SPECIAL [detachable ANY]
+		local
+			jv: detachable ANY
+		do
+			jv := s_jclinit_0
+			Result := jsv
+		ensure
+			class
+		end
+
+	jci: CELL [BOOLEAN]
+		once
+			create Result.put (False)
+		ensure
+			class
+		end
+
+	x_instance: INTEGER = 0
+
+	jhas (s: INTEGER): BOOLEAN
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_image_rotation_util_0, {JSEL}.z_jm__create_rotated_image_2 then
+				Result := True
+			else
+			end
+		end
+
+	jdispatch (s: INTEGER; this: detachable ANY; a: SPECIAL [detachable ANY]): detachable ANY
+		do
+			inspect s
+			when {JSEL}.z_jinit___jc_image_rotation_util_0 then
+				Result := i_jinit___jc_image_rotation_util_0 (this)
+			when {JSEL}.z_jm__create_rotated_image_2 then
+				Result := i_jm__create_rotated_image_2 (this, a [0], a [1])
+			else
+				Result := {JR}.no_method (this, s)
+			end
+		end
+
+feature -- Java methods
+
+	s_jclinit_0: detachable ANY
+		local
+			jv: detachable ANY
+		do
+			if not jci.item then
+				jci.put (True)
+				jv := {JR}.sput (jsv, x_instance, {E_JC_IMAGE_ROTATION_UTIL}.s_jnew_0)
+			end
+		ensure
+			class
+		end
+
+	s_jm__get_instance_0: detachable ANY
+		local
+			jv: detachable ANY
+		do
+			jv := s_jclinit_0
+			Result := jsv.item (x_instance)
+		ensure
+			class
+		end
+
+	s_jnew_0: detachable ANY
+		local
+			jv: detachable ANY
+			t1: detachable ANY
+		do
+			jv := s_jclinit_0
+			jv := {E_JC_IMAGE_ROTATION_UTIL}.s_jclinit_0
+			t1 := {JR}.alloc ({E_JC_IMAGE_ROTATION_UTIL}.jdesc, False)
+			jv := {E_JC_IMAGE_ROTATION_UTIL}.i_jinit___jc_image_rotation_util_0 (t1)
+			Result := t1
+		ensure
+			class
+		end
+
+	i_jinit___jc_image_rotation_util_0 (this: detachable ANY): detachable ANY
+		local
+			jv: detachable ANY
+		do
+			jv := {E_J_OBJECT}.i_jinit___j_object_0 (this)
+		ensure
+			class
+		end
+
+	i_jm__create_rotated_image_2 (this, a1, a2: detachable ANY): detachable ANY
+		local
+			v_l__original_image: detachable ANY
+			v_l__rotation_in_degrees: detachable ANY
+			v_l__image: detachable ANY
+			v_l__original_play_n_image: detachable ANY
+			v_l__original_h_t_m_l_image: detachable ANY
+			v_l__html_image: detachable ANY
+			v_l__canvas_image: detachable ANY
+			v_l__canvas_surface: detachable ANY
+			jv: detachable ANY
+		do
+			v_l__original_image := a1
+			v_l__rotation_in_degrees := a2
+			v_l__image := {JR}.send ({E_JC_IMAGE_CREATION_UTIL}.s_jm__get_instance_0, {JSEL}.z_jm__get_instance_2, {ARRAY [detachable ANY]} <<{JR}.send (v_l__original_image, {JSEL}.z_jm__get_width_0, {ARRAY [detachable ANY]} <<>>), {JR}.send (v_l__original_image, {JSEL}.z_jm__get_height_0, {ARRAY [detachable ANY]} <<>>)>>)
+			if {JR}.tb ({JR}.send (v_l__image, {JSEL}.z_jm__is_mutable_0, {ARRAY [detachable ANY]} <<>>)) then
+				v_l__original_play_n_image := Void
+				if {JR}.tb ({JR}.send (v_l__original_image, {JSEL}.z_jm__is_mutable_0, {ARRAY [detachable ANY]} <<>>)) then
+					v_l__original_h_t_m_l_image := v_l__original_image
+					v_l__original_play_n_image := {JR}.send (v_l__original_h_t_m_l_image, {JSEL}.z_jm__get_image_0, {ARRAY [detachable ANY]} <<>>)
+				else
+					v_l__original_h_t_m_l_image := v_l__original_image
+					v_l__original_play_n_image := {JR}.send (v_l__original_h_t_m_l_image, {JSEL}.z_jm__get_image_0, {ARRAY [detachable ANY]} <<>>)
+				end
+				v_l__html_image := v_l__image
+				v_l__canvas_image := {JR}.send (v_l__html_image, {JSEL}.z_jm__get_image_0, {ARRAY [detachable ANY]} <<>>)
+				v_l__canvas_surface := {JR}.send (v_l__html_image, {JSEL}.z_jm__get_canvas_surface_1, {ARRAY [detachable ANY]} <<v_l__canvas_image>>)
+				jv := {JR}.send (v_l__canvas_surface, {JSEL}.z_jm__translate_2, {ARRAY [detachable ANY]} <<{JR}.op_div_i ({JR}.send (v_l__original_play_n_image, {JSEL}.z_jm__width_0, {ARRAY [detachable ANY]} <<>>), {INTEGER_64} 2), {JR}.op_div_i ({JR}.send (v_l__original_play_n_image, {JSEL}.z_jm__height_0, {ARRAY [detachable ANY]} <<>>), {INTEGER_64} 2)>>)
+				jv := {JR}.send (v_l__canvas_surface, {JSEL}.z_jm__rotate_1, {ARRAY [detachable ANY]} <<{JR}.conv ({JR}.rt_math__to_radians_1 (v_l__rotation_in_degrees), 'd')>>)
+				jv := {JR}.send (v_l__canvas_surface, {JSEL}.z_jm__draw_image_3, {ARRAY [detachable ANY]} <<v_l__original_play_n_image, {JR}.op_div_i ({JR}.neg ({JR}.send (v_l__original_play_n_image, {JSEL}.z_jm__width_0, {ARRAY [detachable ANY]} <<>>), 'i'), {INTEGER_64} 2), {JR}.op_div_i ({JR}.neg ({JR}.send (v_l__original_play_n_image, {JSEL}.z_jm__height_0, {ARRAY [detachable ANY]} <<>>), 'i'), {INTEGER_64} 2)>>)
+				Result := v_l__image
+			else
+				{JR}.throw ({E_JC_EXCEPTION}.s_jnew_1 ({STRING_32} "Not Mutable"))
+			end
+		ensure
+			class
+		end
+
+end
+

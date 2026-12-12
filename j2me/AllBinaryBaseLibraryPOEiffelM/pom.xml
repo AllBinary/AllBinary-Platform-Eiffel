@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMEiffel</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMEiffel</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryEiffelM</module>
+        <module>../TempBaseJavaLibraryEiffelM</module>
+        
+        <module>../../allbinary_src/LogEiffelM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcEiffelM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryEiffelM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryEiffelM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryEiffelM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryEiffelM</module>
+
+        <module>../ExceptionHTMLJavaLibraryEiffelM</module>
+        <module>../J2MEExceptionLibraryEiffelM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryEiffelM</module>
+        <module>../J2MEUtilJavaLibraryEiffelM</module>
+        <module>../J2MEColorJavaLibraryEiffelM</module>
+        <module>../EventJ2MELibraryEiffelM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryEiffelM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryEiffelM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryEiffelM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryEiffelM</module>-->
+        <module>../logging/LoggingNoneEiffelM</module>
+        <module>../logging/LoggingJ2MEAllEiffelM</module>
+        <module>../logging/LoggingJ2MEExceptionEiffelM</module>
+        <!--<module>../logging/LoggingAndroidAllEiffelM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionEiffelM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryEiffelM</module>
+        
+        <module>../lib/BaseMathLibraryEiffelM</module>
+        <module>../lib/BasicMathLibraryEiffelM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryEiffelM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryEiffelM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryEiffelM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryEiffelM</module>
+        <module>../time/TimeJavaLibraryEiffelM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryEiffelM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryEiffelM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryEiffelM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryEiffelM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryEiffelM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOEiffelM</module>
+
+        <module>../lib/TrigBaseLibraryEiffelM</module>
+
+    </modules>
+
+</project>
+

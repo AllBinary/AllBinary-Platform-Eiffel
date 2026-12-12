@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMEiffel</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMEiffel</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryEiffelM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryEiffelM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryEiffelM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryEiffelM</module>
+                <module>../../games/GameScoresLocalLibraryEiffelM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryEiffelM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryEiffelM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryEiffelM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryEiffelM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryEiffelM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryEiffelM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryEiffelM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryEiffelM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryEiffelM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workeiffel/j2me/media/graphics/FormJMEJavaLibraryEiffelM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workeiffel/j2me/media/graphics/FormJSEJavaLibraryEiffelM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryEiffelM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryEiffelM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryEiffelM</module>-->
+
+        <!--
+                <module>../../../../workeiffel/j2me/ScreenCaptureAndroidJavaLibraryEiffelM</module>
+        -->
+    </modules>
+
+</project>
+
